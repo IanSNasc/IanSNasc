@@ -32,15 +32,15 @@
 <h2>Tecnologias e ferramentas</h2>
 <p>
 <strong>Interfaces</strong><br>
-<img src="perfil-assets/react.png" height="28" alt="React"> <img src="perfil-assets/typescript.png" height="28" alt="TypeScript"> <img src="perfil-assets/javascript.png" height="28" alt="JavaScript">
+<img src="perfil-assets/tecnologias/react.png" height="28" alt="React"> <img src="perfil-assets/tecnologias/typescript.png" height="28" alt="TypeScript"> <img src="perfil-assets/tecnologias/javascript.png" height="28" alt="JavaScript">
 </p>
 <p>
 <strong>Serviços e dados</strong><br>
-<img src="perfil-assets/flask.png" height="28" alt="Flask"> <img src="perfil-assets/python.png" height="28" alt="Python"> <img src="perfil-assets/postgresql.png" height="28" alt="PostgreSQL"> <img src="perfil-assets/supabase.png" height="28" alt="Supabase">
+<img src="perfil-assets/tecnologias/flask.png" height="28" alt="Flask"> <img src="perfil-assets/tecnologias/python.png" height="28" alt="Python"> <img src="perfil-assets/tecnologias/postgresql.png" height="28" alt="PostgreSQL"> <img src="perfil-assets/tecnologias/supabase.png" height="28" alt="Supabase">
 </p>
 <p>
 <strong>Testes e versão</strong><br>
-<img src="perfil-assets/vitest.png" height="28" alt="Vitest"> <img src="perfil-assets/playwright.png" height="28" alt="Playwright"> <img src="perfil-assets/git.png" height="28" alt="Git">
+<img src="perfil-assets/tecnologias/vitest.png" height="28" alt="Vitest"> <img src="perfil-assets/tecnologias/playwright.png" height="28" alt="Playwright"> <img src="perfil-assets/tecnologias/git.png" height="28" alt="Git">
 </p>
 <h2>Projetos em destaque</h2>
 <table width="100%">
