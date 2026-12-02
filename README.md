@@ -1,0 +1,96 @@
+<img src="perfil-assets/capa.png" alt="Capa em mangá com traços em preto e vermelho" width="100%">
+<h1 align="center">Ian Santos</h1>
+<p align="center">
+<b>Desenvolvimento web e qualidade de software</b>
+<br>Salvador, Bahia</p>
+<p align="center">
+<a href="https://iansnasc.github.io/portfolio-qa-ian-santos/">Portfólio</a>　·　<a href="https://iansnasc.github.io/portfolio-qa-ian-santos/cv/Ian-Santos-Desenvolvimento.pdf">Currículo</a>　·　<a href="https://www.linkedin.com/in/ian-santos-qa">LinkedIn</a>
+</p>
+<h2>Sobre mim</h2>
+<table width="100%">
+<tr>
+<td width="50%" valign="middle">
+<p>Estudo Engenharia de Software e trabalho com suporte de TI. Gosto de investigar falhas, entender o que a pessoa viu na tela e transformar o problema em um teste.</p>
+<p>Nos meus projetos, construo interfaces com React e serviços com Python.</p>
+</td>
+<td width="50%" valign="middle">
+<img src="perfil-assets/atelier.jpg" alt="Cena em mangá de um desenvolvedor ao computador em Salvador" width="100%">
+</td>
+</tr>
+</table>
+<h2>Minha trajetória</h2>
+<table width="100%">
+<tr>
+<td width="50%" valign="middle">
+<b>Formação</b>
+<h3>Engenharia de Software</h3>Universidade Pitágoras Unopar Anhanguera<br>Conclusão prevista em julho de 2027.</td>
+<td width="50%" valign="middle">
+<b>Experiência</b>
+<h3>Auxiliar de Informática</h3>Atacadão · desde abril de 2024<br>Suporte a usuários, investigação de incidentes e validação após manutenções.</td>
+</tr>
+</table>
+<h2>Tecnologias e ferramentas</h2>
+<p>
+<strong>Interfaces</strong><br>
+<img src="perfil-assets/react.png" height="28" alt="React"> <img src="perfil-assets/typescript.png" height="28" alt="TypeScript"> <img src="perfil-assets/javascript.png" height="28" alt="JavaScript">
+</p>
+<p>
+<strong>Serviços e dados</strong><br>
+<img src="perfil-assets/flask.png" height="28" alt="Flask"> <img src="perfil-assets/python.png" height="28" alt="Python"> <img src="perfil-assets/postgresql.png" height="28" alt="PostgreSQL"> <img src="perfil-assets/supabase.png" height="28" alt="Supabase">
+</p>
+<p>
+<strong>Testes e versão</strong><br>
+<img src="perfil-assets/vitest.png" height="28" alt="Vitest"> <img src="perfil-assets/playwright.png" height="28" alt="Playwright"> <img src="perfil-assets/git.png" height="28" alt="Git">
+</p>
+<h2>Projetos em destaque</h2>
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<a href="https://iansnasc.github.io/portfolio-qa-ian-santos/casos/condosphere/">
+<img src="perfil-assets/condosphere-visao-geral.jpg" alt="CondoSphere" width="100%">
+</a>
+<h3>CondoSphere</h3>
+<p>Criei, com apoio de IA, um sistema de gestão condominial. No fluxo de documentos, tratei a diferença entre uma consulta com falha e uma lista vazia.</p>
+<a href="https://iansnasc.github.io/portfolio-qa-ian-santos/casos/condosphere/">Estudo de caso ↗</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://pm-sp-questoes.web.app/">
+<img src="perfil-assets/pmba-painel.jpg" alt="Foco PMBA" width="100%">
+</a>
+<h3>Foco PMBA</h3>
+<p>Desenvolvi uma aplicação de estudos em React para responder questões, revisar erros e acompanhar o progresso.</p>
+<a href="https://pm-sp-questoes.web.app/">Abrir aplicativo ↗</a>
+</td>
+</tr>
+</table>
+<table width="100%">
+<tr>
+<td width="50%" valign="middle">
+<h3>Portal de eventos culturais</h3>
+<p>Rotas Flask e modelos com SQLAlchemy e MySQL para publicar eventos e registrar inscrições.</p>
+<a href="https://github.com/IanSNasc/meu-projeto-flask">Código no GitHub ↗</a>
+</td>
+<td width="50%" valign="middle">
+<h3>Klipper</h3>
+<p>Projeto de extensão em que analisei o agendamento e a integração entre o aplicativo Flutter e a API REST em Flask.</p>
+<a href="https://github.com/IanSNasc/projeto-extensao-2-klipper">Explorar repositório ↗</a>
+</td>
+</tr>
+</table>
+<h2>Testes em números</h2>
+<p align="center">
+<a href="https://iansnasc.github.io/portfolio-qa-ian-santos/casos/condosphere/">
+<img src="perfil-assets/validacao-condo.png" alt="15 cenários de documentos do CondoSphere em 27/11/2026" width="340">
+</a>
+<a href="https://github.com/IanSNasc/portfolio-qa-ian-santos/tree/master/projetos/foco-pmba">
+<img src="perfil-assets/validacao-pmba.png" alt="17 testes locais do Foco PMBA aprovados em 25/11/2026" width="340">
+</a>
+</p>
+<p>Também mantenho exemplos públicos de automação de login com JavaScript e CodeceptJS. <a href="https://github.com/IanSNasc/qa-primeiros-testes-automatizados">Ver os testes</a>
+</p>
+<h2>Vamos conversar?</h2>
+<p>Busco uma oportunidade júnior em desenvolvimento de software.</p>
+<p>
+<a href="https://www.linkedin.com/in/ian-santos-qa">LinkedIn</a>　·　<a href="mailto:ian.s4ntos@gmail.com">E-mail</a>
+</p>
+<img src="perfil-assets/linha.png" alt="" width="100%">
