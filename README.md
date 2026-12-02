@@ -1,4 +1,4 @@
-<img src="perfil-assets/drible-gptzinho.jpg" alt="Ian dribla o GPTzinho em uma quadra de basquete em Salvador" width="100%">
+<img src="perfil-assets/drible-original.jpg" alt="Ian dribla o GPTzinho em uma quadra de basquete em Salvador" width="100%">
 <h1 align="center">Ian Santos</h1>
 <p align="center">
 <b>Desenvolvimento web e qualidade de software</b>
