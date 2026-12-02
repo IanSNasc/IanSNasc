@@ -77,20 +77,14 @@
 </td>
 </tr>
 </table>
-<h2>Testes em números</h2>
+<h2>Qualidade na prática</h2>
+<p>Dois problemas que testei nos meus projetos: uma consulta que falha e uma sessão de estudo que precisa ser retomada.</p>
 <p align="center">
-<a href="https://iansnasc.github.io/portfolio-qa-ian-santos/casos/condosphere/">
-<img src="perfil-assets/validacao-condo.png" alt="15 cenários de documentos do CondoSphere em 27/11/2026" width="340">
-</a>
-<a href="https://github.com/IanSNasc/portfolio-qa-ian-santos/tree/master/projetos/foco-pmba">
-<img src="perfil-assets/validacao-pmba.png" alt="17 testes locais do Foco PMBA aprovados em 25/11/2026" width="340">
-</a>
+<a href="https://iansnasc.github.io/portfolio-qa-ian-santos/casos/condosphere/"><img src="perfil-assets/caso-documentos.svg" width="370" alt="CondoSphere — lista vazia ou erro? 15 cenários de documentos aprovados em 27 de novembro de 2026. Abrir estudo de caso."></a>
+<a href="https://github.com/IanSNasc/portfolio-qa-ian-santos/tree/master/projetos/foco-pmba"><img src="perfil-assets/caso-estudos.svg" width="370" alt="Foco PMBA — progresso, filtros e backup. 17 testes locais aprovados em 25 de novembro de 2026. Explorar validação."></a>
 </p>
-<p>Também mantenho exemplos públicos de automação de login com JavaScript e CodeceptJS. <a href="https://github.com/IanSNasc/qa-primeiros-testes-automatizados">Ver os testes</a>
-</p>
-<h2>Vamos conversar?</h2>
-<p>Busco uma oportunidade júnior em desenvolvimento de software.</p>
-<p>
-<a href="https://www.linkedin.com/in/ian-santos-qa">LinkedIn</a>　·　<a href="mailto:ian.s4ntos@gmail.com">E-mail</a>
-</p>
-<img src="perfil-assets/linha.png" alt="" width="100%">
+<p>Quer ver um teste por dentro? <a href="https://github.com/IanSNasc/qa-primeiros-testes-automatizados">Explore os cenários de login em JavaScript e CodeceptJS ↗</a></p>
+
+<h2 align="center">Vamos conversar?</h2>
+<p align="center">Busco uma oportunidade júnior em desenvolvimento de software.<br>Se algum projeto chamou sua atenção, vou gostar de conversar sobre como o construí.</p>
+<p align="center"><a href="https://www.linkedin.com/in/ian-santos-qa"><b>Conversar no LinkedIn ↗</b></a>　·　<a href="mailto:ian.s4ntos@gmail.com"><b>Enviar e-mail ↗</b></a></p>
