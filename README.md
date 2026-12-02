@@ -1,4 +1,4 @@
-<img src="perfil-assets/capa.png" alt="Capa em mangá com traços em preto e vermelho" width="100%">
+<img src="perfil-assets/drible-gptzinho.jpg" alt="Ian dribla o GPTzinho em uma quadra de basquete em Salvador" width="100%">
 <h1 align="center">Ian Santos</h1>
 <p align="center">
 <b>Desenvolvimento web e qualidade de software</b>
@@ -14,7 +14,7 @@
 <p>Nos meus projetos, construo interfaces com React e serviços com Python.</p>
 </td>
 <td width="50%" valign="middle">
-<img src="perfil-assets/atelier.jpg" alt="Cena em mangá de um desenvolvedor ao computador em Salvador" width="100%">
+<img src="perfil-assets/revendo-a-jogada.jpg" alt="Ian e o GPTzinho revêm a jogada em um tablet à beira da quadra" width="100%">
 </td>
 </tr>
 </table>
